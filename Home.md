@@ -1,3 +1,3 @@
 ![Water Monitor](https://github.com/UedaTakeyuki/monitor/raw/master/doc/monitor.jpg)
 # Monitor
-The MONITOR
+"Monitor" is a Web application which show current data and pictures posted from the "Slider".
