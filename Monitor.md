@@ -18,14 +18,14 @@
 make data folder of your slider with same name of your slider's serial_id.
 
 ## steps
-1. get your slider's serial_id as:  
+1. get your slider's serial_id. on ``slider`` as:  
 ```
 $ python -m piserialnumber
 000000000abcdefgh
 ```  
 in this case, serial_id is 000000000abcdefgh.
 
-2. at monitor, cd uploads
+2. return back to ``monitor``, cd uploads
 3. cp -rf org YOUR-SERIAL-ID   
 for example:  
 ```
@@ -36,4 +36,7 @@ cp -rf org 000000000abcdefgh
 sudo chmod -R www-data 000000000abcdefgh
 ```  
 remark: DON'T grant write permission to "USER", like ```sudo chmod a+w ``` because the file with USER write permission is cause of taking over!
- 
+
+
+
+## sensor and image setting files.
